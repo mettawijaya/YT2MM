@@ -1,0 +1,6 @@
+@"
+bin/*.exe
+downloads/*
+!downloads/.gitkeep
+"@ | Out-File -Encoding utf8 .gitignore
+New-Item -ItemType File -Path downloads\.gitkeep -Force | Out-Null

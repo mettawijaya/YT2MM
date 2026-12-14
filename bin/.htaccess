@@ -1,0 +1,4 @@
+# Program (yt-dlp, ffmpeg) tidak boleh diunduh lewat browser
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>

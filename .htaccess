@@ -1,0 +1,7 @@
+# Hanya bisa diakses dari komputer ini (Apache 2.4)
+<IfModule mod_authz_core.c>
+    Require local
+</IfModule>
+
+# Jangan tampilkan isi folder
+Options -Indexes

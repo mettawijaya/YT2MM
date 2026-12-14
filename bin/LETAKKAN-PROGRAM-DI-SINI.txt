@@ -1,0 +1,2 @@
+Letakkan yt-dlp.exe dan ffmpeg.exe di folder ini.
+Lihat README.md untuk tautan unduhan.
